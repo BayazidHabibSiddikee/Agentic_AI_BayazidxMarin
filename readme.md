@@ -471,5 +471,9 @@ The knowledge base is stored in `faiss_db/`. Corrupted or image-only PDFs are sk
 
 ---
 
+## Acknowledgements
+
+[Equibles](https://equibles.com): stock market data API
+
 *Built for: Bayazid — Rajshahi, Bangladesh*
 *Codename: HS-02 | Status: OPERATIONAL* 🐸
